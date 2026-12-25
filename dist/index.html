@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>纸上算法 · 数据结构开放自习室</title><meta name="description" content="七章知识、四天零基础带练、算法动态演示、画树训练、题库与错题本。免费、可离线运行。">
+<style>
+:root{--ink:#121310;--dim:#565952;--rule:#d8dad2;--bg:#f5f5ef;--wash:#eceee6;--bold:#19251c}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:17px/1.65 KaiTi,STKaiti,"Kaiti SC",serif;background:var(--bg)}button,input,textarea,select{font:inherit;color:inherit}button,a{cursor:pointer;touch-action:manipulation}button{background:#fff;border:1px solid #bdbfb7;padding:7px 14px;border-radius:6px;line-height:1.45}button:hover{background:var(--wash);border-color:var(--bold)}button:disabled{opacity:.44;cursor:default}button.dark,.on{color:white!important;background:var(--bold)!important;border-color:var(--bold)}:focus-visible{outline:3px double #494e43;outline-offset:3px}input,select,textarea{background:white;max-width:100%;padding:8px 12px;border:1px solid #b8bcb2;border-radius:6px;min-width:0}textarea{width:100%;resize:vertical}p{margin:7px 0 13px;overflow-wrap:anywhere}a{color:inherit;text-underline-offset:4px}h1,h2,h3{margin:0;line-height:1.32}h1{font-size:clamp(25px,3vw,34px);letter-spacing:.01em;margin:7px 0 15px}h2{font-size:23px}h3{font-size:19px;margin:15px 0 5px}small,.small,.eyebrow{font-size:14px;color:var(--dim)}.eyebrow{letter-spacing:1px;font-weight:bold}.max{max-width:1170px;margin:auto;padding:0 27px}header{background:white;border-bottom:1px solid var(--rule)}.row,.spread,.brand,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.spread{justify-content:space-between}.brand{font-size:23px;font-weight:bold;gap:12px}.brand svg{height:39px;width:39px}header .max{min-height:78px;gap:16px;padding-block:12px}nav button{border:none;border-radius:0;padding:10px 8px;background:transparent;font-size:16px;border-bottom:2px solid transparent}nav .chosen{border-bottom:2px solid black;font-weight:bold}.days{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:21px 0}.day{position:relative;text-align:left;background:transparent;padding:12px 17px;border-color:var(--rule);display:flex;align-items:center;gap:14px}.day strong{font-size:24px;font-weight:400}.day.chosen{background:white;border:1px solid var(--ink);box-shadow:inset 4px 0 var(--ink)}.day b{font-size:17px;display:block}.day small{display:block;margin-top:2px}.layout{display:grid;grid-template-columns:252px minmax(0,1fr);gap:20px;align-items:start}.paper,.side{background:white;border:1px solid var(--rule);border-radius:9px}.paper{padding:26px 32px;min-width:0}.side{padding:15px 12px;min-width:0}.layout>*{min-width:0}.side h3{margin:0 6px 12px}.side button{display:block;text-align:left;width:100%;border:0;border-radius:5px;padding:11px 9px;font-size:16px;line-height:1.48}.side button+button{margin-top:4px}.side .here{background:var(--wash);font-weight:bold}.side small{display:block;margin-top:3px;font-weight:normal}.side .aside{border-top:1px solid var(--rule);margin-top:12px;padding:12px 8px 2px;font-size:14px;color:var(--dim)}.tag{font-size:14px;padding:2px 9px;border-radius:4px;background:var(--wash)}.stage{margin:17px 0 15px;border:1px solid #cfd2c9;border-radius:8px;overflow:hidden}.stageheader,.stagefoot{background:#f8f9f5;padding:11px 16px}.stageheader{border-bottom:1px solid var(--rule)}.stagefoot{border-top:1px solid var(--rule)}.stagebody{padding:13px 18px 16px;overflow-wrap:anywhere}.stagebody h3{margin:0 0 6px}.stagebody p{line-height:1.58;font-size:16px}.group{margin:8px 0}.group>small{display:block;margin-bottom:4px}.boxes{display:flex;gap:5px;flex-wrap:wrap;align-items:center}.box{display:inline-flex;min-width:41px;min-height:36px;align-items:center;justify-content:center;text-align:center;border:1px solid #a2a69b;padding:4px 9px;background:#fff;border-radius:4px;font-size:17px;overflow-wrap:anywhere;max-width:100%}.box.hot{background:#26332a;color:#fff;font-weight:bold;border-color:#26332a}.flow .box:not(:last-child){margin-right:15px;position:relative}.flow .box:not(:last-child):after{content:"→";position:absolute;left:calc(100% + 2px);color:#202320}svg text{font-family:KaiTi,STKaiti,serif}.tree{overflow:auto;text-align:center}.tree svg{display:block;margin:0 auto}.stage input[type=range]{flex:1;min-width:62px;max-width:175px;padding:0;accent-color:#233526}.stage details{font-size:15px;padding:6px 16px 10px;background:#fff}.stage details input{flex:1;min-width:130px}summary{cursor:pointer;font-weight:bold}details p{margin:9px 0}.line{border-top:1px solid var(--rule);padding-top:15px;margin-top:19px}.prompt{border-left:3px solid #293c2c;padding:2px 0 3px 16px;margin:21px 0 10px}.prompt input{flex:1;min-width:110px}.response{margin-top:9px;font-size:16px}.panel{background:#f5f6f1;padding:15px 17px;margin:14px 0;border-radius:6px}.done{font-weight:bold}.option{display:flex;width:100%;text-align:left;margin:10px 0;gap:14px;padding:14px}.option b{font-size:18px}.option.right{border:2px solid #203227;background:var(--wash)}.option.miss{text-decoration:line-through;border:1px dashed #212821}.qnums{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.side .qnums button{margin:0;text-align:center;border:1px solid var(--rule);padding:7px 0}.stack{display:grid;gap:10px}.item{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;padding:13px 14px}.item span{min-width:0}.item small{display:block}.item b{flex-shrink:0}footer{margin:26px 0;font-size:14px;color:var(--dim)}.hidden{display:none!important}.alert{border-left:3px solid black;padding-left:10px}#flash{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#18241d;color:white;border-radius:8px;padding:10px 19px;box-shadow:0 3px 20px #0001;z-index:3}button.slim{font-size:14px;padding:5px 10px}.strip{border-bottom:1px solid var(--rule);margin-bottom:17px;padding-bottom:12px}.snug{max-width:880px;margin:auto}.manage{margin:0 0 20px}.manage input{width:100%}.manage label{display:block;margin-top:12px}#notesList{white-space:pre-wrap}.space{flex:1}
+@media(max-width:850px){.max{padding:0 14px}.layout{grid-template-columns:minmax(0,1fr);gap:12px}.day{padding:9px 12px;gap:8px}.day strong{font-size:19px}.day b{font-size:15px}.day small{font-size:12px}.side{padding:10px 12px}.side .steps{display:flex;overflow:auto;gap:6px}.steps button{white-space:nowrap;width:auto;flex-shrink:0}.side button+button{margin-top:0}.steps{max-width:100%}.side .aside{display:none}.qnums{grid-template-columns:repeat(6,1fr)}.paper{padding:21px}.side h3{font-size:16px;margin:2px 4px 6px}header .max{gap:5px}.days{gap:6px;margin:13px 0}.brand{font-size:21px}nav{gap:4px}nav button{font-size:15px;padding:8px 6px}}
+@media(max-width:580px){.day strong,.day small{display:none}.day b{font-size:14px}.day{padding:10px 3px;justify-content:center}.paper{padding:15px}.brand svg{width:29px;height:29px}nav{width:100%;justify-content:space-between;gap:0}nav button{font-size:14px;padding:7px 2px}.day.chosen{box-shadow:inset 0 -3px var(--ink)}.stagebody{padding:11px}.stageheader,.stagefoot{padding:10px}.stagefoot button,.prompt button{font-size:15px;padding:7px 10px}.box{min-width:34px;padding:4px 7px}.side button{padding:6px 8px;font-size:15px}.item{font-size:15px}.stage input[type=range]{max-width:110px}.row{gap:7px}.stagefoot{gap:6px}.prompt input{width:100%;flex-basis:100%}}
+@media print{header,.days,footer,.side,button,#flash,summary,.noprint{display:none!important}.max,.paper{padding:0;border:0}.layout{display:block}body{background:white;color:black;font:12pt/1.55 KaiTi}.panel,.stage{break-inside:avoid}.box.hot{background:white;color:black;border:2px solid black}.paper{width:100%}}
+dialog{color:var(--ink);width:min(820px,96vw);max-height:90vh;border:1px solid #50554e;border-radius:10px;padding:0 22px 22px}dialog::backdrop{background:#0f151377}table{border-collapse:collapse;font-size:16px;width:100%;min-width:500px}th,td{border-bottom:1px solid #c9ccc5;text-align:left;padding:6px}pre{font:15px/1.6 KaiTi,monospace;padding:12px;overflow:auto;background:#f7f8f3}
+.tree-entry{margin:14px 0 0}
+#treePad{width:min(820px,98vw);padding:0 clamp(7px,2vw,20px) 16px;max-height:94dvh;overscroll-behavior:contain}
+body:has(#treePad[open]){overflow:hidden}
+#treePad .lab-head{position:sticky;top:0;z-index:8;background:white;padding:10px 0;border-bottom:1px solid var(--rule);margin-bottom:14px}
+#treePad .lab-head h2{font-size:20px}
+#ds-tree-lab{--foreground:var(--ink);--background:#fff;--card:#fff;--card-foreground:var(--ink);--muted-foreground:var(--dim);--muted:var(--wash);--border:var(--rule);--destructive:#a72b24;--green:#14603a;--viz-series-1:#136858;--viz-series-2:#975016;--primary:var(--bold);--primary-foreground:#fff;--font-size-base:15px;font:15px/1.5 "Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+#ds-tree-lab .viz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#ds-tree-lab .btn{padding:7px 11px;line-height:1.45}
+#ds-tree-lab .btn-primary{color:var(--primary-foreground);background:var(--primary);border-color:var(--primary)}
+#ds-tree-lab .btn[aria-pressed="true"]{background:var(--wash);color:var(--bold);border-color:var(--bold);box-shadow:inset 0 -2px var(--bold);font-weight:bold}
+#ds-tree-lab .form-select,#ds-tree-lab .form-control{font-size:16px;max-width:100%;padding:6px 9px}
+#ds-tree-lab .text-small{font-size:13px}
+#ds-tree-lab .text-muted{color:var(--muted-foreground)}
+#ds-tree-lab .text-destructive{color:var(--destructive)}
+#ds-tree-lab .sr-only{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
+@media(pointer:coarse){#ds-tree-lab .btn,#ds-tree-lab .form-select,#ds-tree-lab .form-control{min-height:44px;min-width:44px}}
+</style><link rel="stylesheet" href="enhancements.css"></head>
+<body>
+<header><div class="max spread"><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 8L7 22M20 8l13 14M7 22l10 11" stroke="#15231a" stroke-width="1.8" fill="none"/><g fill="#fff" stroke="#15231a" stroke-width="2"><circle cx="20" cy="8" r="5"/><circle cx="7" cy="22" r="5"/><circle cx="33" cy="22" r="5"/><circle cx="17" cy="33" r="4" fill="#15231a"/></g></svg>纸上算法 <span class="small">数据结构 · 开放自习室</span></div><nav id="nav"></nav></div></header>
+<div class="max"><div id="overview" class="overview"></div><div class="days" id="days"></div><main id="main"></main><footer class="spread"><span id="status"></span><a href="open-source.zip" download>下载开源代码 · MIT</a><button class="slim" onclick="mode('notes')">笔记与备份</button></footer></div>
+<dialog id="reader"></dialog><div id="flash" class="hidden" role="status"></div>
+<dialog id="treePad" aria-labelledby="treePadTitle">
+ <div class="lab-head spread"><h2 id="treePadTitle">动手画树</h2><button type="button" onclick="this.closest('dialog').close()">返回原页</button></div>
+ <div id="treePadBody"></div>
+</dialog>
+<template id="treePadTpl"><div id="ds-tree-lab" lang="zh-CN">
+  <div class="dt-picker">
+    <select class="form-select" aria-label="选择画树练习" data-part="exercise">
+      <option>入门 · 我的第一棵树</option>
+      <option>练习 3 · 完全二叉树</option>
+      <option>练习 4 · 前序和中序</option>
+      <option>变式 · 后序和中序</option>
+      <option>练习 5 · 哈夫曼树</option>
+      <option>自由画树</option>
+    </select>
+  </div>
+  <div data-part="source" class="dt-source"></div>
+  <div class="viz-row" data-part="pieces" role="group" aria-label="待放结点"></div>
+  <div class="dt-drawing" data-part="picture" role="group" aria-label="我的树"></div>
+  <div class="dt-bottom">
+    <div data-part="current" class="text-small" aria-live="polite"></div>
+    <div class="viz-row">
+      <button class="btn" type="button" data-part="undo">撤销</button>
+      <button class="btn btn-primary" type="button" data-part="judge">检查答案</button>
+    </div>
+  </div>
+  <div data-part="feedback" class="dt-fb" aria-live="polite"></div>
+  <div data-part="more"></div>
+</div>
+<style>
+#ds-tree-lab{max-width:100%;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;overflow-wrap:anywhere;line-height:1.55;color:var(--foreground);font-variant-numeric:tabular-nums}
+#ds-tree-lab .dt-picker{max-width:calc(100% - 84px);min-width:0;display:flex;align-items:center;min-height:43px}
+#ds-tree-lab .dt-bottom,#ds-tree-lab .dt-source{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px}
+#ds-tree-lab .dt-source{justify-content:flex-start}
+#ds-tree-lab .dt-seq{letter-spacing:.13em;font-family:ui-monospace,Consolas,monospace}
+#ds-tree-lab .dt-drawing{position:relative;min-width:0;border-radius:14px;isolation:isolate;background-color:color-mix(in srgb,var(--muted) 34%,var(--background));background-image:radial-gradient(color-mix(in srgb,var(--foreground) 13%,transparent) .75px,transparent .85px);background-size:17px 17px}
+#ds-tree-lab .dt-drawing>svg{display:block;overflow:visible}
+#ds-tree-lab .dt-at{position:absolute;transform:translate(-50%,-50%);width:max-content;display:flex;align-items:center;justify-content:center}
+#ds-tree-lab .dt-root{height:135px;display:grid;place-items:center}
+#ds-tree-lab .dt-stem{font-weight:500}
+#ds-tree-lab .dt-fb:empty,#ds-tree-lab [data-part="more"]:empty{display:none}
+#ds-tree-lab .dt-fb{padding:1px 0 1px 10px;border-inline-start:3px solid var(--viz-series-1)}
+#ds-tree-lab .dt-fb[data-issue="true"]{border-color:var(--destructive)}
+#ds-tree-lab .dt-bits{display:flex;flex-wrap:wrap;gap:5px 18px;padding-top:8px}
+#ds-tree-lab .dt-char{width:5em}
+</style>
+</template>
+
+
+
+<script src="tree-pad.js"></script><script src="linear-tree.js"></script><script src="sorting-search.js"></script><script src="extra-quiz.js"></script><script src="app.js"></script><script src="enhancements.js"></script></body></html>
